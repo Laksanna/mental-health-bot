@@ -1,0 +1,50 @@
+# Python virtual environment
+backend/venv/
+.venv/
+env/
+ENV/
+backend/models/
+# Environment variables
+.env
+.env.example
+.env.*
+
+# Configuration files with secrets
+config.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribution / packaging
+.eggs/
+dist/
+build/
+*.egg-info/
+
+# Node modules (frontend)
+node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3

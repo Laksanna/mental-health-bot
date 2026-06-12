@@ -1,0 +1,38 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+python-dotenv==1.0.1
+pydantic[email]==2.0.0
+bcrypt==4.1.1
+python-jose[cryptography]==3.3.0
+
+# Emotion Detection
+deepface>=0.0.93
+opencv-python==4.9.0.80
+mtcnn==0.1.1
+Pillow==10.3.0
+numpy==1.26.4
+tensorflow>=2.15.0
+tf-keras
+setuptools  # required by mtcnn==0.1.1 for pkg_resources
+
+# Greenlet — pinned to 2.0.2 which ships a pre-built cp39-win_amd64 wheel
+greenlet==2.0.2
+
+# LangChain + LLM (all must be same major version — 0.3.x)
+langchain>=0.3,<0.4
+langchain-groq>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+langchain-huggingface>=0.3,<0.4
+
+# RAG - Vector DB + Embeddings
+chromadb==0.5.3
+sentence-transformers==3.0.0
+
+# Database
+sqlalchemy==2.0.30
+
+# Text Sentiment
+vaderSentiment==3.3.2
