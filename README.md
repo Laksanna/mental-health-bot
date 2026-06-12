@@ -1,4 +1,4 @@
-# Serenity — Next-Gen Emotion-Aware Mental Health Platform
+# Serenity💙 — Next-Gen Emotion-Aware Mental Health Platform
 
 A full-stack AI-powered mental health support platform with real-time facial emotion recognition, empathetic LLM responses, and mood tracking.
 
@@ -13,12 +13,11 @@ cd backend
 python -m venv venv
 venv\Scripts\activate   # Windows
 
-# Install dependencies (~5-10 min — TensorFlow + DeepFace)
+# Install dependencies
 pip install -r requirements.txt
 
 # Configure environment
 copy .env.example .env
-# Edit .env and add your GROQ_API_KEY (free at console.groq.com)
 
 # Start the API server
 uvicorn main:app --reload --port 8000
@@ -44,7 +43,7 @@ App: http://localhost:5173
 ```
 User Browser
     │
-    ├── Camera → POST /api/emotion → DeepFace (MTCNN) → emotion scores
+    ├── Camera → POST /api/emotion → MobileNet → emotion scores
     │
     └── Message → POST /api/chat →
             │
@@ -115,7 +114,7 @@ new-mental-health/
 │   ├── services/
 │   │   ├── auth_service.py     # JWT, password hashing
 │   │   ├── llm_service.py      # LangChain + Groq
-│   │   ├── emotion_service.py  # DeepFace integration
+│   │   ├── emotion_service.py  
 │   │   ├── rag_service.py      # ChromaDB retrieval
 │   │   ├── crisis_filter.py    # Safety checks
 │   │   ├── response_coordinator.py  # Message orchestration
