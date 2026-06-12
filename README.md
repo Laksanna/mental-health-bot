@@ -1,4 +1,4 @@
-# Serenity💙 — Next-Gen Emotion-Aware Mental Health Platform
+# Serenity💙 — Emotion-Aware Mental Health Support Platform
 
 A full-stack AI-powered mental health support platform with real-time facial emotion recognition, empathetic LLM responses, and mood tracking.
 
