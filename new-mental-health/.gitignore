@@ -3,19 +3,26 @@ backend/venv/
 .venv/
 env/
 ENV/
+
+# Models and Databases (Large files or local data)
 backend/models/
+backend/chroma_db/
+backend/*.db
+backend/*.sqlite3
 
 # Environment variables
-.env
-.env.example
-.env.*
+**/.env
+**/.env.example
+**/.env.*
 
 # Configuration files with secrets
-config.py
+backend/config.py
 
 # Python cache
-backend/__pycache__/
-
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
 
 # Distribution / packaging
 .eggs/
@@ -44,6 +51,3 @@ Thumbs.db
 *.log
 logs/
 
-# Database
-*.db
-*.sqlite3
