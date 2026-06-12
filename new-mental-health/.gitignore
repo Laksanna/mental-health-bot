@@ -3,7 +3,8 @@ backend/venv/
 .venv/
 env/
 ENV/
-backend/models/
+
+
 # Environment variables
 .env
 .env.example
